@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b18">
+<meta name="description" content="سورتینگ قنبری؛ تأمین، سورتینگ، بسته‌بندی و صادرات محصولات تازه کشاورزی با استانداردهای حرفه‌ای.">
+<title>سورتینگ قنبری | تجارت هوشمند محصولات تازه</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+ --ink:#101b18;--ink2:#182722;--green:#243d32;--green2:#365747;--gold:#c7a66a;
+ --gold2:#e1c58e;--cream:#f5f2e9;--paper:#fbfaf6;--muted:#a9b2a9;--line:rgba(255,255,255,.13);
+ --shadow:0 24px 70px rgba(0,0,0,.18);--serif:Georgia,serif;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Vazirmatn",sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit}
+::selection{background:var(--gold);color:var(--ink)}
+.container{width:min(1200px,calc(100% - 48px));margin:auto}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:2px}
+.eyebrow:before{content:"";width:34px;height:1px;background:currentColor}
+.section-title{font-size:clamp(30px,4vw,51px);line-height:1.45;margin:17px 0 15px;font-weight:800;letter-spacing:-1.5px}
+.section-copy{color:#69736c;line-height:2.1;max-width:620px;font-size:14px}
+.gold{color:var(--gold)}
+/* navigation */
+.nav-wrap{position:fixed;z-index:50;top:0;left:0;right:0;padding:17px 0;transition:.35s}
+.nav-wrap.scrolled{background:rgba(16,27,24,.94);backdrop-filter:blur(18px);padding:10px 0;box-shadow:0 8px 35px #0002}
+.nav{display:flex;align-items:center;justify-content:space-between;color:white}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:43px;height:43px;border:1px solid #c7a66a;border-radius:50%;display:grid;place-items:center;position:relative;color:var(--gold2);font-family:var(--serif);font-size:24px}
+.brand-mark:after{content:"";position:absolute;inset:5px;border:1px solid #c7a66a66;border-radius:50%}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:.2px}.brand-name small{display:block;color:#b9c1b9;font-size:9px;letter-spacing:2px;font-weight:500;margin-top:1px}
+.nav-links{display:flex;align-items:center;gap:31px;color:#e0e5df;font-size:12px}
+.nav-links a{transition:.25s}.nav-links a:hover{color:var(--gold2)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;padding:13px 21px;background:var(--gold);color:var(--ink);font-size:12px;font-weight:800;border:1px solid var(--gold);transition:.3s;cursor:pointer}
+.nav-cta:hover,.btn:hover{background:var(--gold2);transform:translateY(-3px);box-shadow:0 12px 30px #c7a66a33}
+.arrow{font-size:18px;line-height:0}
+.menu-btn{display:none;background:none;border:0;color:white;font-size:25px}
+/* hero */
+.hero{min-height:790px;height:min(900px,100svh);background:var(--ink);position:relative;display:flex;align-items:center;color:white;overflow:hidden}
+.hero-image{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,16,.96) 0%,rgba(10,20,16,.82) 42%,rgba(10,20,16,.18) 100%),url("https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=2200&q=88") center/cover;transform:scale(1.04);animation:heroZoom 15s ease-out forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101b18 0%,transparent 23%,transparent 75%,#101b1877 100%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:90px 90px;mask-image:linear-gradient(90deg,black,transparent 80%)}
+.hero-content{position:relative;z-index:2;padding-top:85px;max-width:720px}
+.hero-kicker{display:flex;align-items:center;gap:13px;color:var(--gold2);font-size:11px;letter-spacing:2px;font-weight:700;animation:rise .8s both}
+.hero-kicker span{width:44px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(43px,6.6vw,82px);line-height:1.35;letter-spacing:-2.5px;margin:27px 0 20px;font-weight:900;animation:rise .9s .12s both}
+.hero h1 em{font-style:normal;color:var(--gold2);display:block}
+.hero-desc{color:#d0d6cf;font-size:15px;line-height:2.2;max-width:540px;animation:rise .9s .24s both}
+.hero-actions{display:flex;align-items:center;gap:27px;margin-top:34px;animation:rise .9s .36s both}
+.text-link{color:white;font-size:12px;display:flex;align-items:center;gap:10px}
+.text-link span{width:34px;height:34px;border:1px solid #ffffff66;border-radius:50%;display:grid;place-items:center;transition:.3s}
+.text-link:hover span{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.hero-stamp{position:absolute;z-index:2;left:7%;bottom:105px;width:130px;height:130px;border:1px solid #c7a66a99;border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--gold2);font-size:10px;line-height:1.8;letter-spacing:1px;animation:rotate 35s linear infinite}
+.hero-stamp:before{content:"";position:absolute;inset:8px;border:1px dashed #c7a66a99;border-radius:50%}
+.hero-stamp b{font:34px var(--serif);display:block}
+.hero-scroll{position:absolute;z-index:2;bottom:32px;right:50%;transform:translateX(50%);color:#c3cbc3;font-size:9px;letter-spacing:2px;display:flex;gap:12px;align-items:center}
+.hero-scroll:after{content:"";height:35px;width:1px;background:var(--gold)}
+@keyframes rotate{to{transform:rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+/* trust strip */
+.trust{background:var(--ink);color:white;border-top:1px solid var(--line);padding:25px 0 32px}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:5px 25px;border-left:1px solid var(--line);display:flex;align-items:center;gap:15px}
+.trust-item:last-child{border:0}.trust-icon{width:40px;height:40px;color:var(--gold);flex:none}
+.trust-item strong{display:block;font-size:13px}.trust-item small{display:block;color:#9da99f;font-size:10px;margin-top:5px}
+/* about */
+.about{padding:125px 0 115px;background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
+.about-visual{position:relative;min-height:520px}
+.about-photo{position:absolute;inset:0 45px 40px 0;background:url("https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1100&q=85") center/cover}
+.about-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101b1855,transparent 55%)}
+.photo-outline{position:absolute;inset:22px 22px 17px 22px;border:1px solid var(--gold);pointer-events:none}
+.about-note{position:absolute;bottom:0;left:0;background:var(--green);color:white;padding:25px 28px;width:220px;box-shadow:var(--shadow)}
+.about-note b{font:42px var(--serif);color:var(--gold2);display:block}.about-note span{font-size:11px;color:#d4ddd4}
+.about-copy .section-copy{margin:0 0 25px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:30px 0 34px}
+.point{display:flex;gap:11px;align-items:flex-start;font-size:12px;font-weight:700}
+.point-mark{width:25px;height:25px;border:1px solid #c7a66a;border-radius:50%;display:grid;place-items:center;color:#967642;flex:none;font-size:12px}
+.point small{display:block;color:#778078;font-weight:400;margin-top:4px;line-height:1.7}
+/* products */
+.products{padding:120px 0;background:var(--paper)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:48px}
+.section-head .section-copy{max-width:410px}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product-card{position:relative;min-height:430px;overflow:hidden;background:var(--ink);color:white;isolation:isolate}
+.product-card:before{content:"";position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .8s;z-index:-2}
+.product-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,20,16,.96),rgba(10,20,16,.04) 80%);z-index:-1}
+.product-card:hover:before{transform:scale(1.08)}
+.product-card:nth-child(1):before{background-image:url("https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=85")}
+.product-card:nth-child(2):before{background-image:url("https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?auto=format&fit=crop&w=900&q=85")}
+.product-card:nth-child(3):before{background-image:url("https://images.unsplash.com/photo-1568584711271-6c929fb49b60?auto=format&fit=crop&w=900&q=85")}
+.product-index{position:absolute;top:25px;right:25px;color:#e2c991;font:italic 17px var(--serif)}
+.product-content{position:absolute;bottom:0;padding:30px;width:100%}
+.product-line{height:1px;width:40px;background:var(--gold);margin-bottom:17px;transition:width .4s}
+.product-card:hover .product-line{width:75px}
+.product-content h3{font-size:24px;margin:0 0 9px}.product-content p{font-size:11px;color:#c5cec5;line-height:2;margin:0;max-width:290px}
+/* process */
+.process{background:var(--ink);color:white;padding:115px 0 120px;position:relative;overflow:hidden}
+.process:before{content:"Q";position:absolute;left:-30px;top:-180px;font:500px Georgia;color:#ffffff06}
+.process .section-copy{color:#aab5ac}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:62px;position:relative}
+.process-grid:before{content:"";position:absolute;top:27px;right:8%;left:8%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.process-step{padding:0 22px;position:relative}
+.step-no{width:55px;height:55px;border:1px solid #a88a54;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold2);font:20px var(--serif);position:relative;z-index:1;margin-bottom:25px;transition:.35s}
+.process-step:hover .step-no{background:var(--gold);color:var(--ink);transform:rotate(12deg)}
+.process-step h3{font-size:15px;margin:0 0 10px}.process-step p{font-size:11px;line-height:2;color:#aab5ac;margin:0}
+/* quality */
+.quality{padding:120px 0;background:#eae7dd}
+.quality-grid{display:grid;grid-template-columns:1fr 1fr;gap:85px;align-items:center}
+.quality-visual{height:500px;position:relative;background:url("https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?auto=format&fit=crop&w=1100&q=85") center/cover}
+.quality-visual:after{content:"";position:absolute;inset:18px;border:1px solid #e1c58e}
+.quality-badge{position:absolute;right:-28px;bottom:35px;background:var(--green);color:white;padding:23px 26px;z-index:2;max-width:210px}
+.quality-badge b{color:var(--gold2);font-size:14px;display:block;margin-bottom:7px}.quality-badge span{font-size:10px;line-height:1.9;color:#d3dbd3}
+.quality-list{margin-top:30px}
+.quality-row{display:flex;gap:18px;padding:17px 0;border-bottom:1px solid #d1cec4}
+.quality-row:last-child{border:0}.quality-number{font:20px var(--serif);color:#a18450}
+.quality-row strong{font-size:13px;display:block}.quality-row p{font-size:11px;color:#778078;line-height:1.8;margin:5px 0 0}
+/* export band */
+.export-band{padding:90px 0;background:var(--green);color:white;position:relative;overflow:hidden}
+.export-band:after{content:"";position:absolute;width:480px;height:480px;border:1px solid #ffffff17;border-radius:50%;left:-140px;top:-220px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
+.export-inner{display:flex;align-items:center;justify-content:space-between;gap:40px;position:relative;z-index:1}
+.export-inner h2{font-size:clamp(26px,4vw,43px);line-height:1.55;margin:14px 0}
+.export-inner p{font-size:12px;color:#d0d9d0;line-height:2;max-width:610px}
+.export-actions{display:flex;flex-direction:column;gap:15px;min-width:190px}
+.export-actions .btn{white-space:nowrap}.export-actions .outline{border:1px solid #ffffff66;color:white;padding:13px 20px;text-align:center;font-size:11px;transition:.3s}.export-actions .outline:hover{border-color:var(--gold);color:var(--gold2)}
+/* contact */
+.contact{padding:120px 0;background:var(--paper)}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:85px}
+.contact-info{margin-top:35px}
+.contact-line{display:flex;align-items:center;gap:15px;margin:22px 0}
+.contact-symbol{width:43px;height:43px;border:1px solid #d6c59f;color:#9b7d46;display:grid;place-items:center}
+.contact-line small{display:block;color:#929b92;font-size:10px;margin-bottom:4px}.contact-line strong{font-size:12px}
+.contact-form{background:white;padding:38px;box-shadow:0 20px 70px #1c2a2010;border:1px solid #ece9e0}
+.form-title{font-size:20px;font-weight:800;margin:0 0 8px}.form-sub{font-size:11px;color:#879087;margin:0 0 28px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}
+.field label{font-size:10px;color:#68736b;font-weight:700}
+.field input,.field select,.field textarea{width:100%;border:1px solid #e4e5df;background:#fbfbf8;padding:13px 14px;font:12px "Vazirmatn";outline:none;transition:.25s;color:var(--ink);border-radius:0}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);background:white}
+.field textarea{min-height:105px;resize:vertical}
+.form-submit{margin-top:20px;width:100%;border:0}
+.form-note{font-size:9px;color:#929b92;line-height:1.8;margin-top:13px}
+/* footer */
+.footer{background:#0b1411;color:white;padding:60px 0 25px}
+.footer-top{display:flex;justify-content:space-between;gap:40px;padding-bottom:45px;border-bottom:1px solid #ffffff1b}
+.footer-about{max-width:360px}.footer-about p{font-size:11px;line-height:2.1;color:#9da99f;margin-top:18px}
+.footer-links{display:flex;gap:65px}.footer-col strong{font-size:12px;display:block;margin-bottom:17px;color:var(--gold2)}.footer-col a{display:block;color:#aab4ab;font-size:10px;margin:12px 0;transition:.2s}.footer-col a:hover{color:white}
+.footer-bottom{display:flex;justify-content:space-between;gap:20px;padding-top:22px;color:#77837a;font-size:9px}
+.back-top{position:fixed;bottom:23px;left:23px;width:43px;height:43px;background:var(--gold);color:var(--ink);display:grid;place-items:center;z-index:40;opacity:0;pointer-events:none;transform:translateY(10px);transition:.3s;border:0;cursor:pointer}
+.back-top.show{opacity:1;pointer-events:auto;transform:none}
+/* reveal and motion */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:none}
+.delay-1{transition-delay:.12s}.delay-2{transition-delay:.24s}.delay-3{transition-delay:.36s}
+@media(max-width:900px){
+ .nav-links{gap:17px}.nav-links a{font-size:10px}.nav-cta{padding:11px 13px;font-size:10px}
+ .about-grid,.quality-grid{gap:45px}.process-step{padding:0 12px}.contact-grid{gap:40px}
+}
+@media(max-width:700px){
+ .container{width:min(100% - 34px,520px)}
+ .nav-wrap{padding:12px 0}.nav-links{display:none;position:absolute;top:65px;right:17px;left:17px;background:#14221c;padding:22px;flex-direction:column;align-items:stretch;gap:0;border:1px solid #ffffff1c}
+ .nav-links.open{display:flex}.nav-links a{padding:13px 5px;border-bottom:1px solid #ffffff12;font-size:12px}
+ .nav-cta{display:none}.menu-btn{display:block}
+ .hero{min-height:740px;height:92svh}.hero-image{background-position:58% center;background-image:linear-gradient(90deg,rgba(10,20,16,.91),rgba(10,20,16,.55)),url("https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1400&q=85")}
+ .hero-content{padding-top:55px}.hero h1{font-size:47px;letter-spacing:-1.4px}.hero-desc{font-size:13px}.hero-stamp{width:90px;height:90px;left:20px;bottom:90px;font-size:7px}.hero-stamp b{font-size:24px}
+ .trust-inner{grid-template-columns:1fr 1fr;gap:20px 0}.trust-item{padding:5px 12px}.trust-item:nth-child(2){border:0}.trust-item strong{font-size:11px}
+ .about,.products,.process,.quality,.contact{padding:80px 0}
+ .about-grid,.quality-grid,.contact-grid{grid-template-columns:1fr;gap:45px}
+ .about-visual{min-height:390px}.about-photo{right:25px;bottom:30px}.about-note{width:175px;padding:17px}.about-note b{font-size:32px}
+ .section-head{display:block}.section-head .section-copy{margin-top:10px}
+ .product-grid{grid-template-columns:1fr;gap:13px}.product-card{min-height:390px}
+ .process-grid{grid-template-columns:1fr 1fr;gap:35px 10px;margin-top:45px}.process-grid:before{display:none}.process-step{padding:0 8px}
+ .quality-visual{height:380px;margin-left:20px}.quality-badge{right:-15px}
+ .export-inner{display:block}.export-actions{flex-direction:row;flex-wrap:wrap;margin-top:25px}.export-actions>*{flex:1}
+ .contact-form{padding:24px 18px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}
+ .footer-top{display:block}.footer-links{gap:35px;margin-top:35px}.footer-bottom{flex-direction:column}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<header class="nav-wrap" id="navbar">
+ <div class="container nav">
+  <a class="brand" href="#home" aria-label="سورتینگ قنبری">
+   <span class="brand-mark">Q</span><span class="brand-name">سورتینگ قنبری<small>QANBARI SORTING & TRADE</small></span>
+  </a>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">صفحه اصلی</a><a href="#about">درباره ما</a><a href="#products">محصولات</a><a href="#process">فرآیند کار</a><a href="#quality">استاندارد کیفیت</a><a href="#contact">ارتباط با ما</a>
+  </nav>
+  <a class="nav-cta" href="#contact">شروع همکاری <span class="arrow">←</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="باز کردن منو">☰</button>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-image"></div><div class="hero-grid"></div>
+ <div class="container"><div class="hero-content">
+  <div class="hero-kicker"><span></span> FROM FARM TO GLOBAL MARKETS</div>
+  <h1>تازگی، با معیارهای<br><em>تجارت جهانی.</em></h1>
+  <p class="hero-desc">سورتینگ قنبری؛ همراه مطمئن شما در تأمین، درجه‌بندی، بسته‌بندی و تجارت محصولات تازه کشاورزی. کیفیتی که از مزرعه آغاز می‌شود و با اعتماد به مقصد می‌رسد.</p>
+  <div class="hero-actions"><a class="btn" href="#products">مشاهده محصولات <span class="arrow">←</span></a><a class="text-link" href="#about"><span>↙</span> بیشتر درباره ما</a></div>
+ </div></div>
+ <div class="hero-stamp"><div><b>Q</b>FRESHNESS<br>WITHOUT<br>COMPROMISE</div></div>
+ <div class="hero-scroll">SCROLL TO EXPLORE</div>
+</section>
+
+<section class="trust"><div class="container trust-inner">
+ <div class="trust-item"><svg class="trust-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M24 5 39 11v12c0 10-6 16-15 20C15 39 9 33 9 23V11z"/><path d="m17 24 5 5 10-11"/></svg><div><strong>کنترل کیفیت دقیق</strong><small>از دریافت تا بسته‌بندی</small></div></div>
+ <div class="trust-item"><svg class="trust-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M5 18h38M9 18v22h30V18M16 18V9h16v9M18 28h12M18 34h12"/></svg><div><strong>بسته‌بندی اصولی</strong><small>متناسب با بازار مقصد</small></div></div>
+ <div class="trust-item"><svg class="trust-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="24" cy="24" r="18"/><path d="M6 24h36M24 6c7 7 7 29 0 36M24 6c-7 7-7 29 0 36"/></svg><div><strong>نگاه فرامرزی</strong><small>آماده همکاری تجاری</small></div></div>
+ <div class="trust-item"><svg class="trust-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M7 39h34M11 39V19l13-10 13 10v20M18 39V27h12v12M18 20h.1M30 20h.1"/></svg><div><strong>تأمین هدفمند</strong><small>هماهنگ با نیاز مشتری</small></div></div>
+</div></section>
+
+<section class="about" id="about"><div class="container about-grid">
+ <div class="about-visual reveal"><div class="about-photo"></div><div class="photo-outline"></div><div class="about-note"><b>Q.</b><span>کیفیت، جزئی از هویت ماست؛ نه یک وعده تبلیغاتی.</span></div></div>
+ <div class="about-copy reveal delay-1"><div class="eyebrow">ABOUT QANBARI</div><h2 class="section-title">تجارت محصولات تازه،<br>با نگاهی <span class="gold">متفاوت.</span></h2>
+  <p class="section-copy">در سورتینگ قنبری، مسیر محصول از انتخاب و تأمین تا سورت، آماده‌سازی و بسته‌بندی با نگاهی دقیق و مسئولانه دنبال می‌شود. هدف ما ایجاد تجربه‌ای مطمئن برای خریداران عمده، تأمین‌کنندگان و شرکای تجاری است.</p>
+  <p class="section-copy">ما باور داریم در تجارت محصولات کشاورزی، جزئیات تعیین‌کننده‌اند؛ یکنواختی محصول، سلامت ظاهری، بسته‌بندی مناسب و تعهد در ارتباط، پایه‌های یک همکاری ماندگار هستند.</p>
+  <div class="about-points">
+   <div class="point"><span class="point-mark">✓</span><div>انتخاب و تفکیک دقیق<small>توجه به کیفیت و یکنواختی محصول</small></div></div>
+   <div class="point"><span class="point-mark">✓</span><div>آماده‌سازی حرفه‌ای<small>متناسب با سفارش و بازار هدف</small></div></div>
+   <div class="point"><span class="point-mark">✓</span><div>ارتباط شفاف تجاری<small>هماهنگی روشن در تمام مراحل</small></div></div>
+   <div class="point"><span class="point-mark">✓</span><div>نگاه بلندمدت<small>تمرکز بر اعتماد و همکاری پایدار</small></div></div>
+  </div>
+  <a class="btn" href="#contact">گفت‌وگو درباره همکاری <span class="arrow">←</span></a>
+ </div>
+</div></section>
+
+<section class="products" id="products"><div class="container">
+ <div class="section-head reveal"><div><div class="eyebrow">OUR PRODUCTS</div><h2 class="section-title">محصولات منتخب،<br><span class="gold">کیفیت قابل اتکا.</span></h2></div><p class="section-copy">تمرکز ما بر محصولات تازه و پرتقاضای کشاورزی است. نوع محصول، درجه‌بندی، حجم سفارش و شیوه بسته‌بندی بر اساس توافق و نیاز بازار هدف هماهنگ می‌شود.</p></div>
+ <div class="product-grid">
+  <article class="product-card reveal"><span class="product-index">01 / FRESH</span><div class="product-content"><div class="product-line"></div><h3>بادمجان</h3><p>انتخاب و سورت بادمجان با توجه به اندازه، ظاهر و کیفیت مورد انتظار خریدار.</p></div></article>
+  <article class="product-card reveal delay-1"><span class="product-index">02 / FRESH</span><div class="product-content"><div class="product-line"></div><h3>گوجه‌فرنگی</h3><p>آماده‌سازی و درجه‌بندی محصول برای سفارش‌های عمده و بازارهای متنوع.</p></div></article>
+  <article class="product-card reveal delay-2"><span class="product-index">03 / FRESH</span><div class="product-content"><div class="product-line"></div><h3>صیفی‌جات متنوع</h3><p>امکان بررسی تأمین سایر محصولات فصلی بر اساس ظرفیت و توافق تجاری.</p></div></article>
+ </div>
+</div></section>
+
+<section class="process" id="process"><div class="container">
+ <div class="reveal"><div class="eyebrow">HOW WE WORK</div><h2 class="section-title">از مزرعه تا مقصد؛<br><span class="gold">یک مسیر حساب‌شده.</span></h2><p class="section-copy">فرآیندی منظم برای اینکه محصول، مطابق مشخصات توافق‌شده آماده تحویل شود.</p></div>
+ <div class="process-grid">
+  <div class="process-step reveal"><div class="step-no">01</div><h3>تأمین و انتخاب</h3><p>بررسی محصول ورودی و انتخاب بر اساس سفارش، فصل و معیارهای کیفی توافق‌شده.</p></div>
+  <div class="process-step reveal delay-1"><div class="step-no">02</div><h3>سورت و درجه‌بندی</h3><p>تفکیک محصول بر اساس اندازه، ظاهر و مشخصات موردنیاز مشتری.</p></div>
+  <div class="process-step reveal delay-2"><div class="step-no">03</div><h3>بسته‌بندی و آماده‌سازی</h3><p>آماده‌سازی سفارش با توجه به نوع محصول و الزامات بازار مقصد.</p></div>
+  <div class="process-step reveal delay-3"><div class="step-no">04</div><h3>هماهنگی و ارسال</h3><p>هماهنگی نهایی سفارش، اسناد و شیوه تحویل با طرفین همکاری.</p></div>
+ </div>
+</div></section>
+
+<section class="quality" id="quality"><div class="container quality-grid">
+ <div class="quality-visual reveal"><div class="quality-badge"><b>QUALITY IS OUR STANDARD</b><span>هر سفارش با مشخصات روشن و معیارهای کیفی مورد توافق طرفین آماده می‌شود.</span></div></div>
+ <div class="reveal delay-1"><div class="eyebrow">OUR COMMITMENT</div><h2 class="section-title">اعتماد، در جزئیات<br><span class="gold">ساخته می‌شود.</span></h2><p class="section-copy">کیفیت تنها به ظاهر محصول محدود نیست. از شفافیت در مشخصات سفارش تا دقت در آماده‌سازی و بسته‌بندی، هر مرحله در شکل‌گیری یک تجربه تجاری خوب نقش دارد.</p>
+  <div class="quality-list">
+   <div class="quality-row"><span class="quality-number">01</span><div><strong>شفافیت در مشخصات سفارش</strong><p>هماهنگی درباره نوع، درجه، وزن و نوع بسته‌بندی پیش از نهایی‌شدن سفارش.</p></div></div>
+   <div class="quality-row"><span class="quality-number">02</span><div><strong>توجه به سلامت محصول</strong><p>دقت در انتخاب، جابه‌جایی و آماده‌سازی متناسب با ماهیت محصول تازه.</p></div></div>
+   <div class="quality-row"><span class="quality-number">03</span><div><strong>تعهد در ارتباطات</strong><p>پاسخ‌گویی روشن و هماهنگی مرحله‌به‌مرحله با مشتری و شریک تجاری.</p></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section class="export-band"><div class="container export-inner">
+ <div><div class="eyebrow">LET'S BUILD A PARTNERSHIP</div><h2>آماده‌ایم درباره یک همکاری<br><span class="gold">تجاری مطمئن گفت‌وگو کنیم.</span></h2><p>برای دریافت اطلاعات محصولات، بررسی ظرفیت تأمین یا مذاکره درباره سفارش عمده و صادرات، با مجموعه سورتینگ قنبری در ارتباط باشید.</p></div>
+ <div class="export-actions"><a class="btn" href="#contact">درخواست همکاری <span class="arrow">←</span></a><a class="outline" href="#products">آشنایی با محصولات</a></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container contact-grid">
+ <div class="reveal"><div class="eyebrow">CONTACT & INQUIRIES</div><h2 class="section-title">شروع یک ارتباط،<br><span class="gold">آغاز یک همکاری.</span></h2><p class="section-copy">برای استعلام قیمت، دریافت اطلاعات محصولات و هماهنگی سفارش‌های عمده، پیام خود را ارسال کنید. اطلاعات تماس واقعی مجموعه را در بخش زیر جایگزین کنید.</p>
+  <div class="contact-info">
+   <div class="contact-line"><span class="contact-symbol">⌖</span><div><small>نشانی مجموعه</small><strong>آدرس رسمی سورتینگ قنبری را وارد کنید</strong></div></div>
+   <div class="contact-line"><span class="contact-symbol">✆</span><div><small>تماس مستقیم</small><strong>شماره تماس و واتساپ مجموعه</strong></div></div>
+   <div class="contact-line"><span class="contact-symbol">✉</span><div><small>ایمیل تجاری</small><strong>ایمیل رسمی مجموعه را وارد کنید</strong></div></div>
+  </div>
+ </div>
+ <form class="contact-form reveal delay-1" id="contactForm">
+  <h3 class="form-title">درخواست ارتباط با واحد فروش</h3><p class="form-sub">فرم زیر را تکمیل کنید تا درخواست شما آماده ارسال شود.</p>
+  <div class="form-grid">
+   <div class="field"><label for="name">نام و نام خانوادگی</label><input id="name" name="name" placeholder="نام شما" required></div>
+   <div class="field"><label for="phone">شماره تماس</label><input id="phone" name="phone" type="tel" placeholder="09xxxxxxxxx" required></div>
+   <div class="field"><label for="product">محصول موردنظر</label><select id="product" name="product"><option>بادمجان</option><option>گوجه‌فرنگی</option><option>سایر صیفی‌جات</option><option>همکاری صادراتی</option><option>سایر موارد</option></select></div>
+   <div class="field"><label for="volume">حجم تقریبی سفارش</label><input id="volume" name="volume" placeholder="مثلاً ۱۰ تن"></div>
+   <div class="field full"><label for="message">توضیحات درخواست</label><textarea id="message" name="message" placeholder="جزئیات سفارش یا زمینه همکاری خود را بنویسید..."></textarea></div>
+  </div>
+  <button class="btn form-submit" type="submit">آماده‌سازی درخواست <span class="arrow">←</span></button>
+  <p class="form-note" id="formNote">این نسخه نمایشی است؛ برای ارسال واقعی فرم باید به ایمیل، واتساپ یا سامانه مدیریت درخواست‌ها متصل شود.</p>
+ </form>
+</div></section>
+</main>
+
+<footer class="footer"><div class="container">
+ <div class="footer-top">
+  <div class="footer-about"><a class="brand" href="#home"><span class="brand-mark">Q</span><span class="brand-name">سورتینگ قنبری<small>QANBARI SORTING & TRADE</small></span></a><p>تأمین، سورتینگ، بسته‌بندی و تجارت محصولات تازه کشاورزی؛ با تمرکز بر کیفیت، شفافیت و همکاری پایدار.</p></div>
+  <div class="footer-links">
+   <div class="footer-col"><strong>دسترسی سریع</strong><a href="#about">درباره ما</a><a href="#products">محصولات</a><a href="#process">فرآیند کار</a></div>
+   <div class="footer-col"><strong>همکاری تجاری</strong><a href="#quality">تعهد کیفیت</a><a href="#contact">استعلام و سفارش</a><a href="#contact">ارتباط با ما</a></div>
+  </div>
+ </div>
+ <div class="footer-bottom"><span>© <span id="year"></span> سورتینگ قنبری. تمامی حقوق محفوظ است.</span><span>تازگی، کیفیت و اعتماد؛ در مسیر تجارت.</span></div>
+</div></footer>
+<button class="back-top" id="backTop" aria-label="بازگشت به بالا">↑</button>
+<script>
+const nav=document.getElementById('navbar'),back=document.getElementById('backTop'),menu=document.getElementById('menuBtn'),links=document.getElementById('navLinks');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>35);back.classList.toggle('show',window.scrollY>550)},{passive:true});
+back.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.13});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(e.currentTarget);
+ const body=`درخواست همکاری سورتینگ قنبری%0Aنام: ${encodeURIComponent(d.get('name'))}%0Aتلفن: ${encodeURIComponent(d.get('phone'))}%0Aمحصول: ${encodeURIComponent(d.get('product'))}%0Aحجم: ${encodeURIComponent(d.get('volume'))}%0Aتوضیحات: ${encodeURIComponent(d.get('message'))}`;
+ const note=document.getElementById('formNote');note.textContent='فرم آماده شده است. برای ارسال واقعی، نشانی ایمیل یا شماره واتساپ مجموعه باید در کد تنظیم شود.';
+ // Replace the address below with the company's verified business email to enable mail handoff.
+ window.location.href='mailto:EMAIL-ADDRESS-HERE?subject='+encodeURIComponent('درخواست همکاری - سورتینگ قنبری')+'&body='+body;
+});
+</script>
+</body>
+</html>
+
